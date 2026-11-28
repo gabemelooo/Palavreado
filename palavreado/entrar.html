@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Palavreado · Entrar em sala</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/formulario.css">
+</head>
+<body>
+<div class="view" id="view-entrar">
+<header data-topo></header>
+<main class="form">
+<a class="voltar" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Voltar</a>
+<section class="form-card">
+<div class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4"/><path d="M14 8l4 4-4 4M18 12H9"/></svg></div>
+<div><h2>Entrar em sala</h2><p>Digite o código que seu amigo enviou, ou cole o link da sala.</p></div>
+<button type="button" class="pf-card" data-acao="perfil" data-pfcard aria-label="Editar perfil"></button>
+<label class="fld">Código ou link da sala<span class="inp-wrap"><input class="campo cod-in" id="e-cod" placeholder="Ex.: K7M2P" autocomplete="off"><button type="button" class="paste" id="e-colar" aria-label="Colar código ou link" title="Colar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4.5" width="14" height="16.5" rx="2.5"/><path d="M9 4.5V4a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 4v.5M9 12h6M9 16h4"/></svg></button></span></label>
+<label class="fld">Senha <span class="hint">(só se a sala tiver)</span><input class="campo" id="e-senha" inputmode="numeric" maxlength="4" placeholder="4 dígitos" autocomplete="off"></label>
+<div class="fld" id="e-rec-w" hidden>Salas recentes<div class="chips" id="e-rec"></div></div>
+<ol class="dicas"><li>Peça o código de 5 letras ao anfitrião, ou use o link da sala.</li><li>Cole no campo acima. O link já preenche o código sozinho.</li><li>Se a sala tiver senha, digite os 4 dígitos e entre.</li></ol>
+<button class="btn" id="e-ir" type="button">Entrar na sala</button>
+</section>
+</main>
+</div>
+<script src="js/dicionario.js"></script>
+<script src="js/game.js"></script>
+<script src="js/perfil.js"></script>
+<script src="js/comum.js"></script>
+<script src="js/entrar.js"></script>
+</body>
+</html>

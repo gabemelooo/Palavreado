@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Palavreado · Criar sala</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/formulario.css">
+</head>
+<body>
+<div class="view" id="view-criar">
+<header data-topo></header>
+<main class="form">
+<a class="voltar" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Voltar</a>
+<section class="form-card">
+<div class="card-ic azul"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div>
+<div><h2>Criar sala</h2><p>Defina as regras e chame seus amigos com o código.</p></div>
+<button type="button" class="pf-card" data-acao="perfil" data-pfcard aria-label="Editar perfil"></button>
+<div class="fld">Modo<div class="chips" id="c-modo"><button type="button" class="mo on" data-v="singular">Singular<small>1 palavra</small></button><button type="button" class="mo" data-v="dueto">Dueto<small>2 palavras</small></button><button type="button" class="mo" data-v="quarteto">Quarteto<small>4 palavras</small></button></div></div>
+<div class="fld">Máximo de jogadores<div class="chips" id="c-max"><button type="button" class="mo" data-v="2">2</button><button type="button" class="mo" data-v="3">3</button><button type="button" class="mo on" data-v="4">4</button><button type="button" class="mo" data-v="5">5</button><button type="button" class="mo" data-v="6">6</button></div></div>
+<div class="fld">Tempo por rodada<div class="chips" id="c-tempo"><button type="button" class="mo on" data-v="0">Sem limite</button><button type="button" class="mo" data-v="120">2 min</button><button type="button" class="mo" data-v="300">5 min</button></div></div>
+<div class="fld">Rodadas da partida<div class="chips" id="c-rod"><button type="button" class="mo on" data-v="1">Melhor de 1<small>1 vitória</small></button><button type="button" class="mo" data-v="3">Melhor de 3<small>2 vitórias</small></button><button type="button" class="mo" data-v="5">Melhor de 5<small>3 vitórias</small></button></div></div>
+<div class="fld">Senha da sala<div class="chips" id="c-sen"><button type="button" class="mo on" data-v="0">Sem senha</button><button type="button" class="mo" data-v="1">Com senha</button></div><input class="campo" id="c-senha" inputmode="numeric" maxlength="4" placeholder="4 dígitos" autocomplete="off" hidden></div>
+<button class="btn" id="c-ir" type="button">Criar sala</button>
+</section>
+</main>
+</div>
+<script src="js/dicionario.js"></script>
+<script src="js/game.js"></script>
+<script src="js/perfil.js"></script>
+<script src="js/comum.js"></script>
+<script src="js/criar.js"></script>
+</body>
+</html>

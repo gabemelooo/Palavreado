@@ -1,0 +1,21 @@
+.form{width:100%;max-width:520px;padding:18px 16px 40px;display:grid;gap:14px;align-content:start}
+.voltar{display:inline-flex;align-items:center;gap:6px;color:var(--soft);font-weight:800;text-decoration:none;justify-self:start;padding:6px 10px 6px 4px;border-radius:10px;transition:color .2s,transform .2s}
+.voltar:hover{color:var(--ink);transform:translateX(-3px)}.voltar svg{width:18px;height:18px}
+.form-card{background:var(--panel);border-radius:22px;padding:22px;display:grid;gap:18px;animation:in .5s cubic-bezier(.2,1,.3,1) both}
+.form-card h2{margin:0;font-size:1.5rem}.form-card p{margin:0;color:var(--soft);line-height:1.45}
+.form-card .card-ic.azul{background:var(--accent)}
+.cod-in{letter-spacing:.14em;text-transform:uppercase}
+
+.pf-card{display:flex;align-items:center;gap:12px;border:0;background:var(--bg);border-radius:16px;padding:10px 14px 10px 10px;font:inherit;color:var(--ink);text-align:left;cursor:pointer;width:100%;transition:transform .2s,background-color .3s}
+.pf-card:hover{transform:translateY(-2px)}.pf-card:active{transform:scale(.98)}
+.pfc-av{flex:none;width:46px;height:46px;display:block}
+.pf-card .pfc-t{flex:1;min-width:0;display:grid;gap:1px}.pf-card b{font-size:1rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pf-card small{color:var(--soft);font-weight:700;font-size:.75rem}
+.pf-card>svg{width:18px;height:18px;color:var(--soft);flex:none}
+.inp-wrap{position:relative;display:block}.inp-wrap .campo{width:100%;padding-right:54px}
+.paste{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:38px;height:38px;border:0;border-radius:11px;background:var(--panel);color:var(--soft);display:grid;place-items:center;cursor:pointer;transition:background-color .2s,color .2s,transform .15s}
+.paste svg{width:19px;height:19px}.paste:hover{background:var(--accent);color:var(--onp)}.paste:active{transform:translateY(-50%) scale(.92)}
+.form-card .campo{width:100%}
+.dicas{margin:0;padding:14px 16px;list-style:none;display:grid;gap:10px;counter-reset:d;background:var(--bg);border-radius:16px}
+.dicas li{display:flex;gap:12px;align-items:center;color:var(--soft);font-weight:700;font-size:.85rem;line-height:1.35;counter-increment:d}
+.dicas li::before{content:counter(d);flex:none;width:24px;height:24px;border-radius:50%;background:var(--accent);color:var(--onp);display:grid;place-items:center;font-size:.75rem;font-weight:900}
+.hint{font-weight:700;font-size:.74rem;opacity:.85;margin-top:-2px}
